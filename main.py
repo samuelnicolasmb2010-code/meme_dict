@@ -16,4 +16,4 @@ if word in meme_dict.keys():
     print(meme_dict[word])
 else:
     # ¿Qué hacer si no se encuentra la palabra?
-    print("No se ha encontrado la palabra que pusiste :/")
+    print("Error, No se ha encontrado la palabra que pusiste :/")
